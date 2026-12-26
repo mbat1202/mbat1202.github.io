@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mbat1202-hue.github.io/mbat1202/sitemap.xml
